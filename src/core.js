@@ -256,7 +256,7 @@
     }
     toast(await copyText(location.href) ? '링크를 복사했어요' : '주소창의 링크를 복사해 주세요');
   });
-  document.addEventListener('click', e => { if (e.target.closest('[data-kpay]')) toast('카카오페이 송금 링크는 확정 후 연결돼요'); });
+  document.addEventListener('click', e => { const k = e.target.closest('[data-kpay]'); if (k && k.dataset.kpay) window.open(k.dataset.kpay, '_blank', 'noopener'); });   // 링크 없는 단추는 CSS 로 숨김
 
   // 연락하기: 휴대폰 = tel:/sms: 그대로(전화·문자 앱) · 컴퓨터 = 이상한 앱 연결 대신 번호 팝업
   const MOBILE = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
