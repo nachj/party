@@ -124,8 +124,8 @@ html.play .cv-credit,html.play .cv-side,html.play .cv-folio{animation:fd .8s var
 
 /* 갤러리: 3열 1:1 격자 9장, 액자 하나 */
 /* 갤러리 · A06 엽서 묶음(10-11 사용자 지시) */
-.stack{position:relative;aspect-ratio:3/2.36;margin:32px 4px 0;touch-action:pan-y}
-.pc{position:absolute;left:0;right:0;top:0;margin:0;aspect-ratio:3/2;background:#FCFCFD;padding:8px;border-radius:4px;box-shadow:0 12px 26px rgba(29,36,51,.14);transform:translateY(var(--y,0)) rotate(var(--r,0deg));transition:transform .5s var(--ease),opacity .4s var(--ease)}
+.stack{position:relative;aspect-ratio:3/4.36;margin:32px 4px 0;touch-action:pan-y}
+.pc{position:absolute;left:0;right:0;top:0;margin:0;aspect-ratio:3/4;background:#FCFCFD;padding:8px;border-radius:4px;box-shadow:0 12px 26px rgba(29,36,51,.14);transform:translateY(var(--y,0)) rotate(var(--r,0deg));transition:transform .5s var(--ease),opacity .4s var(--ease)}
 .pc button{display:block;width:100%;height:100%;padding:0;cursor:zoom-in;background:var(--tint)}
 .pc img{width:100%;height:100%;object-fit:cover;border-radius:2px;pointer-events:none;-webkit-user-drag:none;user-select:none}
 .stack-ctl{display:flex;align-items:center;justify-content:space-between;margin-top:16px}
@@ -209,7 +209,7 @@ html.play .cv-credit,html.play .cv-side,html.play .cv-folio{animation:fd .8s var
     <div class="cv-body">
       <p class="cv-side mono">Changjoon &amp; Youngju</p>
       <figure class="cv-ph">
-        <img class="prot" {{img:17}} alt="돌담 앞 초원에 나란히 선 창준과 영주" fetchpriority="high">
+        <img class="prot" {{img:17}} alt="창준의 눈을 손으로 가리고 어깨 너머로 장난스럽게 웃는 영주" fetchpriority="high">
         <svg class="badge" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="bp" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><circle cx="50" cy="50" r="49" fill="#FCFCFD" stroke="#1C4AC7" stroke-width=".8"/><text font-size="10.4" fill="#1C4AC7" font-family="Geist Mono, monospace" textLength="236" lengthAdjust="spacing"><textPath href="#bp">CHANGJOON &amp; YOUNGJU · MAY 29 · </textPath></text><circle cx="50" cy="50" r="4" fill="#1C4AC7"/></svg>
       </figure>
     </div>
@@ -263,13 +263,26 @@ html.play .cv-credit,html.play .cv-side,html.play .cv-folio{animation:fd .8s var
 
   <section class="sec gal" aria-labelledby="ga-t">
     <h2 class="t-en rv" id="ga-t">Gallery</h2>
-    <div class="stack rv" data-gallery data-stackbox aria-roledescription="엽서 묶음" aria-label="사진 엽서 여섯 장. 옆으로 밀면 다음 장, 누르면 크게 보기">
-      <figure class="pc"><button type="button" data-lb aria-label="1번째 사진 크게 보기"><img {{img:08}} alt="언덕 멀리 서 있는 두 사람" draggable="false"></button></figure>
-      <figure class="pc"><button type="button" data-lb aria-label="2번째 사진 크게 보기"><img {{img:12}} alt="드레스와 정장 차림으로 손을 잡은 모습" draggable="false"></button></figure>
-      <figure class="pc"><button type="button" data-lb aria-label="3번째 사진 크게 보기"><img {{img:13}} alt="반지를 낀 두 손" draggable="false"></button></figure>
-      <figure class="pc"><button type="button" data-lb aria-label="4번째 사진 크게 보기"><img {{img:14}} alt="식장 버진로드의 손과 부케" draggable="false"></button></figure>
-      <figure class="pc"><button type="button" data-lb aria-label="5번째 사진 크게 보기"><img {{img:16}} alt="흰 꽃과 초록 잎 부케" draggable="false"></button></figure>
-      <figure class="pc"><button type="button" data-lb aria-label="6번째 사진 크게 보기"><img {{img:09}} alt="가로수 사이를 걷는 두 사람" draggable="false"></button></figure>
+    <div class="stack rv" data-gallery data-stackbox aria-roledescription="엽서 묶음" aria-label="사진 엽서 19장. 옆으로 밀면 다음 장, 누르면 크게 보기">
+      <figure class="pc"><button type="button" data-lb aria-label="1번째 사진 크게 보기"><img src="g/01.jpg" width="900" height="1200" alt="창준의 눈을 손으로 가리고 장난스럽게 웃는 영주" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="2번째 사진 크게 보기"><img src="g/02.jpg" width="900" height="1200" alt="호텔 복도에서 창준의 어깨에 기댄 영주" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="3번째 사진 크게 보기"><img src="g/04.jpg" width="900" height="1200" alt="나란히 누워 거꾸로 입 맞추는 두 사람" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="4번째 사진 크게 보기"><img src="g/05.jpg" width="900" height="1200" alt="커튼 앞에서 부케를 들고 웃는 영주" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="5번째 사진 크게 보기"><img src="g/06.jpg" width="900" height="1200" alt="커튼 사이에서 부케로 얼굴을 가린 영주" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="6번째 사진 크게 보기"><img src="g/07.jpg" width="900" height="1200" alt="분홍 칼라 부케를 들어 올린 창준" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="7번째 사진 크게 보기"><img src="g/08.jpg" width="900" height="1200" alt="부케로 얼굴 반을 가린 창준" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="8번째 사진 크게 보기"><img src="g/09.jpg" width="900" height="1200" alt="창준을 뒤에서 껴안은 영주" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="9번째 사진 크게 보기"><img src="g/10.jpg" width="900" height="1200" alt="노을 진 바다 앞에서 베일을 씌우는 두 사람" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="10번째 사진 크게 보기"><img src="g/11.jpg" width="900" height="1200" alt="노을 진 바다 앞 베일 속 입맞춤" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="11번째 사진 크게 보기"><img src="g/12.jpg" width="900" height="1200" alt="호텔 복도에 마주 선 두 사람" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="12번째 사진 크게 보기"><img src="g/15.jpg" width="900" height="1200" alt="바닷가 바위 앞에 나란히 선 두 사람" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="13번째 사진 크게 보기"><img src="g/16.jpg" width="900" height="1200" alt="부케로 창준의 얼굴을 가리고 웃는 영주" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="14번째 사진 크게 보기"><img src="g/17.jpg" width="900" height="1200" alt="부케로 얼굴을 가린 영주와 웃는 창준" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="15번째 사진 크게 보기"><img src="g/18.jpg" width="900" height="1200" alt="초원에서 손을 흔드는 두 사람" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="16번째 사진 크게 보기"><img src="g/20.jpg" width="900" height="1200" alt="창준의 눈을 가리고 올려다보는 영주" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="17번째 사진 크게 보기"><img src="g/21.jpg" width="900" height="1200" alt="집 문 앞에 선 두 사람" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="18번째 사진 크게 보기"><img src="g/24.jpg" width="900" height="1200" alt="돌담 앞 초원에 선 두 사람" loading="lazy" decoding="async" draggable="false"></button></figure>
+      <figure class="pc"><button type="button" data-lb aria-label="19번째 사진 크게 보기"><img src="g/25.jpg" width="900" height="1200" alt="돌담 앞 초원에 나란히 선 두 사람" loading="lazy" decoding="async" draggable="false"></button></figure>
     </div>
     <div class="stack-ctl rv"><button type="button" data-stack="-1" aria-label="이전 엽서">{{icon:chevron-left}}</button><p>밀어서 넘기고, 눌러서 크게</p><button type="button" data-stack="1" aria-label="다음 엽서">{{icon:chevron-right}}</button></div>
   </section>
@@ -323,7 +336,7 @@ html.play .cv-credit,html.play .cv-side,html.play .cv-folio{animation:fd .8s var
   </section>
 
   <footer class="end">
-    <div class="frame rv"><div class="frame-in"><img class="prot" {{img:05}} alt="붉은 꽃 부케를 든 신부"></div></div>
+    <div class="frame rv"><div class="frame-in"><img class="prot" {{img:19}} alt="부케를 든 창준 옆에서 카메라를 든 영주(흑백)"></div></div>
     <div class="roll rv" role="region" aria-label="엔딩 크레딧">
       <dl class="roll-in">
         <div><dt>GROOM</dt><dd>나창준</dd></div>
@@ -338,7 +351,6 @@ html.play .cv-credit,html.play .cv-side,html.play .cv-folio{animation:fd .8s var
       </dl>
     </div>
     {{block:share}}
-    {{block:credits}}
     <p class="credits-music">음악: Pachelbel, Canon in D · United States Air Force Band Strolling Strings (퍼블릭 도메인 · 시안용 앞 2분)</p>
     <audio data-bgm src="bgm-canon.mp3" loop preload="none"></audio>
   </footer>
@@ -367,7 +379,7 @@ var sc=document.createElement('script');sc.src='https://oapi.map.naver.com/opena
 <script>
 /* 엽서 묶음(A06 방식): 밀면 다음·이전 장 · 짧게 누르면 core 라이트박스(data-lb) · 끌었을 땐 클릭 막음 */
 (function(){var st=document.querySelector('[data-stackbox]');if(!st)return;var cards=[].slice.call(st.querySelectorAll('.pc')),ord=cards.slice(),R=[0,-2.6,2.2,-1.4,1.6,-1],busy=false,x0=0,dx=0,on=false,drag=false;
-function lay(){ord.forEach(function(c,k){c.style.zIndex=ord.length-k;c.style.setProperty('--y',(k*10)+'px');c.style.setProperty('--r',R[k]+'deg');c.style.opacity=k<4?1:0;c.setAttribute('aria-hidden',k>0?'true':'false');c.querySelector('button').tabIndex=k>0?-1:0})}
+function lay(){ord.forEach(function(c,k){c.style.zIndex=ord.length-k;c.style.setProperty('--y',(k*10)+'px');c.style.setProperty('--r',(R[k]||0)+'deg');c.style.opacity=k<4?1:0;c.setAttribute('aria-hidden',k>0?'true':'false');c.querySelector('button').tabIndex=k>0?-1:0})}
 lay();
 function nx(dir){if(busy)return;busy=true;if(dir>0){var t=ord[0];t.style.transform='translateX(-125%) rotate(-12deg)';t.style.opacity=0;setTimeout(function(){t.style.transition='none';ord.push(ord.shift());t.style.transform='';lay();t.offsetHeight;t.style.transition='';busy=false},360)}
  else{var l=ord.pop();ord.unshift(l);l.style.transition='none';l.style.transform='translateX(125%) rotate(12deg)';l.style.opacity=0;l.offsetHeight;l.style.transition='';lay();l.style.transform='';setTimeout(function(){busy=false},420)}}
