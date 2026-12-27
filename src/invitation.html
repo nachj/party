@@ -43,12 +43,10 @@
 .cv-side{font-size:12px;writing-mode:vertical-rl;transform:rotate(180deg);align-self:end;white-space:nowrap}
 .cv-ph{position:relative;z-index:1;font-size:16px}
 .cv-ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 70%}
-.badge{position:absolute;left:-30px;top:5%;z-index:3;width:116px;height:116px;animation:spin 24s linear infinite}
 .cv-credit{display:grid;grid-template-columns:1fr auto;align-items:end;gap:12px;margin-top:auto;padding-top:18px}
 .cv-names{font-family:var(--f-ko);font-weight:600;font-size:23px;letter-spacing:.02em}
 .cv-names i{font-family:var(--f-dis);font-style:italic;font-weight:400;color:var(--acc);margin:0 4px}
 .cv-meta{font-size:14px;line-height:1.6;color:var(--sub);text-align:right}
-@keyframes spin{to{transform:rotate(360deg)}}
 /* 첫 화면: 파란 선이 왼쪽 위에서 시작해 표지 둘레 직사각형을 먼저 그린다(10-11 사용자) */
 .cv-rect{position:absolute;inset:calc(10px + env(safe-area-inset-top)) 10px calc(10px + env(safe-area-inset-bottom));z-index:0;pointer-events:none}
 html.play .op-skip{animation:skipOut .4s var(--ease) 2.2s both}   /* 이름 줄이 뜨기 전에 안내 문구를 치운다 */
@@ -61,7 +59,6 @@ html.play .mk{animation:mkO 1s var(--ease) 1.5s both}
 html.play .mk-in{animation:mkI 1s var(--ease) 1.5s both}
 html.play .mk.r,html.play .mk.r .mk-in{animation-delay:1.64s}
 html.play .cv-ph{animation:phup .9s var(--ease) 2.25s both}
-html.play .badge{animation:pop .6s var(--ease) 2.7s both,spin 24s linear 2.7s infinite}
 html.play .cv-credit,html.play .cv-side,html.play .cv-folio{animation:fd .8s var(--ease) 2.7s both}
 @keyframes mkO{from{transform:translateX(-101%)}}
 @keyframes mkI{from{transform:translateX(101%)}}
@@ -214,7 +211,6 @@ html.play .cv-credit,html.play .cv-side,html.play .cv-folio{animation:fd .8s var
       <p class="cv-side mono">Changjoon &amp; Youngju</p>
       <figure class="cv-ph">
         <img class="prot" {{img:17}} alt="창준의 눈을 손으로 가리고 어깨 너머로 장난스럽게 웃는 영주" fetchpriority="high">
-        <svg class="badge" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="bp" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><circle cx="50" cy="50" r="49" fill="#FCFCFD" stroke="#1C4AC7" stroke-width=".8"/><text font-size="10.4" fill="#1C4AC7" font-family="Geist Mono, monospace" textLength="236" lengthAdjust="spacing"><textPath href="#bp">CHANGJOON &amp; YOUNGJU · MAY 29 · </textPath></text><circle cx="50" cy="50" r="4" fill="#1C4AC7"/></svg>
       </figure>
     </div>
     <div class="cv-credit"><p class="cv-names">나창준<i>&amp;</i>김영주</p><p class="cv-meta">2027. 5. 29 토 오후 2:30<br>W스퀘어컨벤션 그레이스홀</p></div>

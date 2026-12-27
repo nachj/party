@@ -18,7 +18,7 @@
   // 토스트
   const toastEl = $('#toast');
   let tt;
-  const toast = m => { toastEl.textContent = m; toastEl.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove('show'), 2000); };
+  const toast = (m, ms = 2000) => { toastEl.textContent = m; toastEl.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove('show'), ms); };
 
   // 오프닝: 세션당 1회 · 탭/키로 건너뜀 · reduced-motion 이면 머리 스크립트가 play 를 붙이지 않는다
   const endOpening = () => {
@@ -256,7 +256,11 @@
     }
     toast(await copyText(location.href) ? '링크를 복사했어요' : '주소창의 링크를 복사해 주세요');
   });
-  document.addEventListener('click', e => { const k = e.target.closest('[data-kpay]'); if (k && k.dataset.kpay) window.open(k.dataset.kpay, '_blank', 'noopener'); });   // 링크 없는 단추는 CSS 로 숨김
+  const isPhone = () => /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));   // iPadOS = Mac 이름
+  document.addEventListener('click', e => {   // 카카오페이 송금 링크 = 휴대폰에서만 열림(PC 는 404) → PC 는 안내만 · 링크 없는 단추는 CSS 로 숨김
+    const k = e.target.closest('[data-kpay]'); if (!k || !k.dataset.kpay) return;
+    if (isPhone()) location.href = k.dataset.kpay; else toast('카카오페이 송금은 휴대폰에서 열려요. 휴대폰으로 청첩장을 열거나 계좌번호를 복사해 주세요', 4000);
+  });
 
   // 연락하기: 휴대폰 = tel:/sms: 그대로(전화·문자 앱) · 컴퓨터 = 이상한 앱 연결 대신 번호 팝업
   const MOBILE = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
